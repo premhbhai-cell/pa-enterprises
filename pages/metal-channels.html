@@ -211,4 +211,28 @@
 		}
 	})();
 </script>
-<span id="PING_IFRAME_FORM_DETECTION" style="display: none;"></span></body></html>
+<span id="PING_IFRAME_FORM_DETECTION" style="display: none;"></span><script id="pa-mobile-menu-fix">
+(function(){
+ function build(){
+  var nav=document.querySelector('.desktop-nav'); var m=document.getElementById('pa-mobile-menu');
+  if(m)return m; if(!nav)return null;
+  m=document.createElement('nav'); m.id='pa-mobile-menu'; m.className='mobile-menu'; m.setAttribute('aria-label','Mobile navigation'); m.hidden=true;
+  nav.querySelectorAll('a').forEach(function(a){var c=document.createElement('a');c.href=a.getAttribute('href');c.textContent=a.textContent;if(a.classList.contains('active'))c.className='active';m.appendChild(c);});
+  var q=document.querySelector('.header-quote'); if(q){var c=document.createElement('a');c.href=q.getAttribute('href');c.textContent='Get a Quote';m.appendChild(c);}
+  var h=document.querySelector('.site-header'); (h||document.body).appendChild(m); return m;
+ }
+ function set(open){
+  var m=build(); if(!m)return; var b=document.querySelector('.menu-button');
+  m.hidden=!open; m.style.display=open?'flex':'none';
+  if(b){b.setAttribute('aria-expanded',open?'true':'false');b.setAttribute('aria-label',open?'Close menu':'Open menu');}
+ }
+ document.addEventListener('click',function(e){
+  var b=e.target.closest&&e.target.closest('.menu-button');
+  if(b){e.preventDefault();e.stopPropagation();var m=build();set(!(m&&!m.hidden));return;}
+  var m=document.getElementById('pa-mobile-menu');
+  if(m&&!m.hidden&&!(e.target.closest&&e.target.closest('#pa-mobile-menu')))set(false);
+ },true);
+ document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false);});
+ window.addEventListener('resize',function(){if(window.innerWidth>760)set(false);});
+})();
+</script></body></html>
