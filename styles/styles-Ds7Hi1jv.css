@@ -3,7 +3,7 @@
 
 
 /* Services page hero enhancement */
-.service-hero{min-height:430px;display:flex;align-items:center;padding:88px 0 82px!important;background:linear-gradient(90deg,rgba(8,18,34,.94) 0%,rgba(8,18,34,.78) 52%,rgba(8,18,34,.24) 100%),url("../images/pa-installation-promotion.jpeg") center/cover no-repeat!important;border:0!important;color:#fff!important}
+.service-hero{min-height:430px;display:flex;align-items:center;padding:88px 0 82px!important;background:linear-gradient(90deg,rgba(8,18,34,.94) 0%,rgba(8,18,34,.78) 52%,rgba(8,18,34,.24) 100%),url("../images/gypsum-pop-detail-11.jpg") center/cover no-repeat!important;border:0!important;color:#fff!important}
 .service-hero:after{border-color:rgba(255,255,255,.16)!important;box-shadow:0 0 0 45px rgba(255,255,255,.035),0 0 0 90px rgba(255,255,255,.025)!important}
 .service-hero .eyebrow,.service-hero h1,.service-hero p{color:#fff!important}
 .service-hero h1{max-width:760px!important;font-size:clamp(40px,5.2vw,68px)!important;line-height:1.08!important;margin:18px 0!important;text-shadow:0 5px 24px rgba(0,0,0,.35)!important}
